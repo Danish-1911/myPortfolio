@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Danish — C# .NET Core Full Stack Developer</title>
+<style>
+  :root{
+    --bg:#0f1720; --card:#1b2430; --accent:#1976d2; --muted:#9aa6b2; --text:#e6eef6;
+    --maxw:1000px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  body{background:var(--bg); color:var(--text); margin:0; padding:32px; display:flex; justify-content:center;}
+  .wrap{width:100%; max-width:var(--maxw);}
+  header{display:flex; gap:16px; align-items:center; margin-bottom:18px;}
+  .avatar{width:86px;height:86px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#0a2540);display:flex;align-items:center;justify-content:center;font-weight:700}
+  h1{margin:0;font-size:22px}
+  p.lead{margin:4px 0 0;color:var(--muted)}
+  .topbar{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+  .chip{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:8px;font-size:13px;color:var(--muted);display:inline-flex;gap:8px;align-items:center}
+  main{display:grid;grid-template-columns: 1fr 320px; gap:24px;}
+  .card{background:var(--card); padding:18px;border-radius:12px;box-shadow: 0 6px 20px rgba(2,6,23,0.6)}
+  h2{margin:0 0 8px 0;color:var(--accent);font-size:14px}
+  .muted{color:var(--muted);font-size:13px}
+  ul{padding-left:18px;margin:8px 0}
+  .skills{display:flex;flex-wrap:wrap;gap:8px}
+  .skill{background:rgba(25,118,210,0.12);color:var(--accent);padding:6px 8px;border-radius:6px;font-size:13px}
+  .project{border-left:3px solid rgba(25,118,210,0.12);padding:10px 12px;margin-bottom:10px}
+  .small{font-size:13px;color:var(--muted)}
+  .contact a{color:var(--text); text-decoration:none}
+  footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+  @media (max-width:900px){ main{grid-template-columns:1fr} .avatar{width:68px;height:68px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">DA</div>
+      <div style="flex:1">
+        <h1>Danish Equbal Arif</h1>
+        <p class="lead">C# .NET Core Full Stack Developer — 3.7 years • Healthcare & Batch Systems</p>
+        <div class="topbar">
+          <div class="chip">Bangalore</div>
+          <div class="chip"><a class="muted contact" href="tel:+919304880749">+91 9304880749</a></div>
+          <div class="chip"><a class="muted contact" href="mailto:danishiqbal1911@gmail.com">danishiqbal1911@gmail.com</a></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Left / Main column -->
+      <section>
+        <div class="card">
+          <h2>Profile</h2>
+          <p class="small">Full Stack .NET Developer experienced in designing and delivering scalable enterprise healthcare applications. Strong with C#, ASP.NET Core, REST APIs, SQL Server, Notification batch systems, EDMS workflows, and WCAG accessibility. Hands-on with Azure App Services, Azure DevOps, SonarQube and Redis Cache.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Professional Experience</h2>
+
+          <div style="margin-bottom:14px">
+            <strong>Gainwell Technologies — Product Developer</strong>
+            <div class="small">May 2022 — Present • Bangalore</div>
+            <ul>
+              <li>Developed scalable healthcare web apps with ASP.NET Core, C#, EF Core & REST APIs.</li>
+              <li>Modernized legacy systems to .NET Core for cloud readiness and maintainability.</li>
+              <li>Designed Notification Batch Services (Email / SMS / Mail) with priority & delivery tracking.</li>
+              <li>Built SSRS reports (DEA Check, License Renewal) and optimized batch stored procedures.</li>
+              <li>Led WCAG 2.1 accessibility fixes for Kendo UI grids and forms.</li>
+              <li>CI/CD using Azure DevOps; code quality via SonarQube; Redis for caching.</li>
+            </ul>
+          </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Selected Projects</h2>
+
+          <div class="project">
+            <strong>AI Workflow Assistant</strong>
+            <div class="small">C#, OpenAI API, LangChain</div>
+            <p class="small">Summarizes support tickets, drafts responses and recommends workflow actions to reduce manual effort.</p>
+          </div>
+
+          <div class="project">
+            <strong>Provider FAQ Chatbot</strong>
+            <div class="small">Python, Flask, LangChain, RAG</div>
+            <p class="small">FAQ chatbot trained on provider docs to automate routine queries and decrease support load.</p>
+          </div>
+
+          <div class="project">
+            <strong>Agentic Task Executor</strong>
+            <div class="small">.NET + GPT-4 + Function Calling</div>
+            <p class="small">Prototype agent that reads batch logs, identifies failures and suggests fixes automatically.</p>
+          </div>
+
+          <div class="project">
+            <strong>Notification Batch Services (Work)</strong>
+            <div class="small">C#, SQL Server</div>
+            <p class="small">Built end-to-end notification pipelines to email, SMS and physical mail with metadata handling & retries.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right / Sidebar -->
+      <aside>
+        <div class="card">
+          <h2>Technical Skills</h2>
+          <div class="skills" style="margin-top:8px">
+            <span class="skill">C#</span><span class="skill">ASP.NET Core</span><span class="skill">EF Core</span>
+            <span class="skill">REST API</span><span class="skill">SQL Server</span><span class="skill">SSRS</span>
+            <span class="skill">JavaScript</span><span class="skill">Kendo UI</span><span class="skill">Razor</span>
+            <span class="skill">Azure App Services</span><span class="skill">Azure DevOps</span><span class="skill">SonarQube</span>
+            <span class="skill">Redis</span><span class="skill">NUnit / XUnit</span><span class="skill">LangChain</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Education</h2>
+          <div class="small"><strong>B.Tech — Electronics & Communication</strong><br>RGPV University (2018–2021) • CGPA: 8.2/10</div>
+          <div class="small" style="margin-top:8px"><strong>Diploma — Electronics & Communication</strong><br>BSF IT, Bangalore (2014–2017) • 89.14%</div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Contact</h2>
+          <div class="small">Phone: <a href="tel:+919304880749" class="contact">+91 9304880749</a></div>
+          <div class="small">Email: <a href="mailto:danishiqbal1911@gmail.com" class="contact">danishiqbal1911@gmail.com</a></div>
+          <div class="small" style="margin-top:8px">Location: Bangalore, India</div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Quick Links</h2>
+          <div class="small">LinkedIn: <a href="#" class="contact">/in/your-link</a></div>
+          <div class="small">GitHub: <a href="#" class="contact">/your-github</a></div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Built by Danish • Available for .NET Full Stack roles • Updated Oct 2025
+    </footer>
+  </div>
+</body>
+</html>
